@@ -1,0 +1,8 @@
+# Ingnore heavy parallel processor dirctories and generated meshes
+processor*/
+**/polyMesh/
+*.foam
+log.*
+
+# Ignore time-step field directories inside results (keep postProcessing & steups)
+results/*/*/[1-9]*/
